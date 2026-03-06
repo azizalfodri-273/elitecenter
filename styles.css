@@ -1,0 +1,14 @@
+
+body{margin:0;font-family:Arial;background:#0b1c2c;color:white;text-align:center}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px;background:black}
+.logo{height:60px}
+nav a{color:white;margin:10px;text-decoration:none}
+.hero{height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:url('https://images.unsplash.com/photo-1544551763-92ab472cad5d') center/cover}
+.btn{background:#ff2a2a;padding:12px 25px;color:white;text-decoration:none;border-radius:6px}
+.section{padding:40px}
+.dark{background:#111}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.card{max-width:250px}
+.card img{width:100%;border-radius:10px}
+.trip{max-width:500px;width:90%;border-radius:10px;margin-top:20px}
+footer{background:black;padding:20px;margin-top:40px}
